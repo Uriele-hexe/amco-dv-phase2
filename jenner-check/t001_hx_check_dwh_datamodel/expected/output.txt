@@ -1,0 +1,58 @@
+
+PROC CONTENTS
+-------------------------------------------------------------------------------
+
+Library: DATIODD
+Datasets: 3
+
+Directory Listing:
+
+Member Name
+--------------------
+DWH_COUNTERPARTIES
+DWH_DATA_MODEL_RACCORDO
+NPL_SOURCEDATA_LIST
+
+--- Dataset: DWH_COUNTERPARTIES ---
+Observations: 2
+Variables: 3
+
+  #  Variable              Type    Len
+---  --------------------  ----  -----
+  1  cod_ist               Char      8
+  2  deleted_field         Char     20
+  3  ragione_sociale       Char    100
+
+--- Dataset: DWH_DATA_MODEL_RACCORDO ---
+Observations: 3
+Variables: 7
+
+  #  Variable              Type    Len
+---  --------------------  ----  -----
+  1  columnName            Char     80
+  2  columnSourceLen        Num      8
+  3  columnSourceType      Char     20
+  4  columnTargetLen        Num      8
+  5  columnTargetType      Char     20
+  6  flgRaccordo           Char      1
+  7  tableName             Char     80
+
+--- Dataset: NPL_SOURCEDATA_LIST ---
+Observations: 1
+Variables: 3
+
+  #  Variable              Type    Len
+---  --------------------  ----  -----
+  1  dataProvider          Char     10
+  2  tableAlias            Char     80
+  3  tableName             Char     80
+
+-------------------------------------------------------------------------------
+
+
+  Obs          DSDWHTABLE     DWHFIELDNAME      CHECK_DIRECTION  IDRECORD       TABLENAME  DWHFIELDTYPE  DWHFIELDNEW  DMFIELDTYPE  DMFIELDSAMET
+-----  ------------------  ---------------  -------------------  --------  --------------  ------------  -----------  -----------  ------------
+    1  DWH_COUNTERPARTIES  COD_IST          DATA MAPPING -> DWH         1  COUNTERPARTIES                D
+    2  DWH_COUNTERPARTIES  RAGIONE_SOCIALE  DATA MAPPING -> DWH         2  COUNTERPARTIES                D
+    3  DWH_COUNTERPARTIES  DELETED_FIELD    DATA MAPPING -> DWH         3  COUNTERPARTIES                D
+

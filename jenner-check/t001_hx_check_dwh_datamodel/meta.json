@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_hx_check_dwh_datamodel",
+  "source_file": "005 - macros/hx_check_dwh_datamodel.sas",
+  "source_blob_sha": "8dad9d2e355e44d745a8ce5acfed28b23330748f",
+  "source_commit": "3cebb1886999624ddd11efb127944f0ef3584a96",
+  "notes": "Macro shipped byte-for-byte (PROC DATASETS CONTENTS scan of a DWH libname, diffed against a data-mapping dictionary via two hash-object passes). The trailing argument-less call in the original file was replaced with an explicit call against small in-line mock tables (mock DATIODD warehouse + mock prvmeta/metadata mapping tables), since the runner ships script text only, no side files. Exercises both diff directions (DWH -> mapping, mapping -> DWH) end to end."
+}

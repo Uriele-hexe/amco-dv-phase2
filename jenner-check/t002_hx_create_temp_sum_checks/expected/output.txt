@@ -1,0 +1,5 @@
+
+  Obs  DATAPROVIDER  COD_IST  DTA_REFERENCE  COD_PORTAFOGLIO_GEST  IDRULE     DES_PORTAFOGLIO_GEST   TIMESTAMP
+-----  ------------  -------  -------------  --------------------  ------  -----------------------  ----------
+    1  DWH           00123            23376  _ND_                  R001    PORTAFOGLIO NON TROVATO  1893499200
+

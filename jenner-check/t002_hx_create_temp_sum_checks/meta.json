@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_hx_create_temp_sum_checks",
+  "source_file": "005 - macros/hx_create_temp_sum_checks.sas",
+  "source_blob_sha": "f53e9b7d7ed18207d11d08de32706870792b2e3b",
+  "source_commit": "3cebb1886999624ddd11efb127944f0ef3584a96",
+  "notes": "Macro shipped byte-for-byte, including its %sysfunc(open/fetch)-driven Attrib-statement generator that inspects a target dataset's column list at macro-compile time and synthesizes a hash object's data portion dynamically. Called with small in-line mock rule-metadata and historical-checks tables shaped to the macro's own field expectations, plus dataProvider/cod_ist/dta_reference globals set the way the real driver program would set them. Left idTrasaction (a pre-existing typo for idTransaction in the original source) unset, exactly as in the repo -- it resolves to an unresolved-symbolic-reference WARNING, not an error, and is faithfully reproduced rather than silently fixed."
+}
