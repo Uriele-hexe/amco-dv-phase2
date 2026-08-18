@@ -1,0 +1,64 @@
+NOTE: Option OBS changed to 100.
+NOTE: Library DATIODD uses 1 concatenated paths.
+NOTE: DATA work.dwh_counterparties
+
+NOTE: Processing inline DATALINES (2 lines)
+
+NOTE: Read 2 rows from DATALINES.
+NOTE: Wrote work.dwh_counterparties (2 rows, 3 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA work.dwh_data_model_raccordo
+
+NOTE: Processing inline DATALINES (3 lines)
+
+NOTE: Read 3 rows from DATALINES.
+NOTE: Wrote work.dwh_data_model_raccordo (3 rows, 7 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: Library PRVMETA uses 1 concatenated paths.
+NOTE: DATA work.npl_sourcedata_list
+
+NOTE: Processing inline DATALINES (1 lines)
+
+NOTE: Read 1 rows from DATALINES.
+NOTE: Wrote work.npl_sourcedata_list (1 rows, 3 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: Library METADATA uses 1 concatenated paths.
++----[Macro: HX_CHECK_DWH_DATAMODEL] -----------------------+
+| Check for any changes on the dwh table data model |
+| ................................................. |
+| Started at : 01JAN2020:12:00:00
++----[Macro: HX_CHECK_DWH_DATAMODEL] -----------------------+
+NOTE: PROC DATASETS library=DATIODD
+
+NOTE: PROC CONTENTS data=DATIODD._all_
+
+NOTE: PROC CONTENTS: OUT=work.DATIODD_datamodel created with 13 rows from 3 datasets
+NOTE: PROC CONTENTS completed: 3 datasets in library DATIODD
+NOTE: DATA work.DATIODD_datamodel
+
+
+NOTE: Read 11 rows from work.DATIODD_datamodel.
+NOTE: Wrote work.DATIODD_datamodel (11 rows, 42 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA _null_
+
+
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
++----[Macro: HX_CHECK_DWH_DATAMODEL] -----------------------+
+| Check for any changes on the dwh table data model |
+| ................................................. |
+| Ended at : 01JAN2020:12:00:00
++----[Macro: HX_CHECK_DWH_DATAMODEL] -----------------------+
+NOTE: PROC PRINT data=work.hx_check_dwh_datamodel
+
+NOTE: PROC PRINT completed: 3 observations printed, 9 variables

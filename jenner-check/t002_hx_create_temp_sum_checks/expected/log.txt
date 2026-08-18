@@ -1,0 +1,58 @@
+NOTE: Option OBS changed to 100.
+NOTE: DATA work.dq_hist_checks
+
+NOTE: Processing inline DATALINES (1 lines)
+
+NOTE: Read 1 rows from DATALINES.
+NOTE: Wrote work.dq_hist_checks (1 rows, 7 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA work.dq_meta_checks
+
+NOTE: Processing inline DATALINES (1 lines)
+
+NOTE: Read 1 rows from DATALINES.
+NOTE: Wrote work.dq_meta_checks (1 rows, 10 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA work.dq_meta_checks
+
+
+NOTE: Read 1 rows from work.dq_meta_checks.
+NOTE: Wrote work.dq_meta_checks (1 rows, 10 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
++----[Macro: HX_CREATE_TEMP_SUM_CHECKS] --------------------------+
+| Create a temporary table about output of checks      |
+| Data model: work.dq_hist_checks                           |
+| .................................................... |
+| Started at : 01JAN2020:12:00:00
++----[Macro: HX_CREATE_TEMP_SUM_CHECKS] --------------------------+
+NOTE: PROC CONTENTS data=work.dq_hist_checks
+
+NOTE: PROC CONTENTS: OUT=_dmChecks created with 7 variables
+NOTE: PROC CONTENTS: data=work.dq_hist_checks obs=1 vars=7 (NOPRINT)
+NOTE: PROC SQL 
+
+NOTE: Macro variable _HASHDATA = "dataProvider","cod_ist","cod_portafoglio_gest","des_portafoglio_gest","idRule","dta_reference","timeStamp"
+NOTE: PROC SQL statement used.
++----[Macro: HX_CREATE_TEMP_SUM_CHECKS] --------------------------+
+| Create a temporary table about output of checks      |
+| Data model: work.dq_hist_checks                           |
+| .................................................... |
+| Ended at : 01JAN2020:12:00:00
++----[Macro: HX_CREATE_TEMP_SUM_CHECKS] --------------------------+
+WARNING: Apparent symbolic reference IDTRASACTION not resolved.
+WARNING: Apparent symbolic reference IDTRASACTION not resolved.
+NOTE: DATA _null_
+
+
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PRINT data=work.hx_create_temp_sum_checks
+
+NOTE: PROC PRINT completed: 1 observations printed, 7 variables

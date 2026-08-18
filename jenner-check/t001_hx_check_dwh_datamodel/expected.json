@@ -1,0 +1,15 @@
+{
+  "_captured_at": "2026-08-18T00:00:00Z",
+  "_captured_run_id": "r_86de3371f41148cabbb2aa9ed51f03d0",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: PROC CONTENTS data=DATIODD._all_",
+    "NOTE: PROC CONTENTS completed: 3 datasets in library DATIODD",
+    "Check for any changes on the dwh table data model",
+    "NOTE: PROC PRINT data=work.hx_check_dwh_datamodel",
+    "NOTE: PROC PRINT completed: 3 observations printed, 9 variables"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

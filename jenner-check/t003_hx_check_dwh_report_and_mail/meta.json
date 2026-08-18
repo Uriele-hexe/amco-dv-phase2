@@ -1,0 +1,7 @@
+{
+  "bundle": "t003_hx_check_dwh_report_and_mail",
+  "source_file": "005 - macros/hx_check_dwh_report_and_mail.sas",
+  "source_blob_sha": "4e808c3001521d0ef92b4f5f1704a69041bc8237",
+  "source_commit": "3cebb1886999624ddd11efb127944f0ef3584a96",
+  "notes": "Macro and its trailing report-driver block shipped byte-for-byte, including the ODSOUT-object-driven custom table rendering (table_start/row_start/format_cell/row_end/table_end). Supplied small in-line mock 'impact' tables shaped like the documented output columns of the sibling macros hx_check_dwh_datamodel and hx_check_in_dataverification (both exercised directly in their own bundles elsewhere in this PR) -- this macro's job is to render whatever impact rows it's given. Only edit: the ODS destination path was redirected from the AMCO network share (&PUBLISHFOLDER.&slash.) to a relative filename. Jenner reports objOds.head_start()/head_end() as 'not implemented; ignored' (a graceful no-op, not an error) -- the report still renders to PDF."
+}

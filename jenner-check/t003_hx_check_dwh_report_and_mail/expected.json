@@ -1,0 +1,18 @@
+{
+  "_captured_at": "2026-08-18T00:00:00Z",
+  "_captured_run_id": "r_c285ae4afb0a424abb3878981ba6e320",
+  "status": "ok",
+  "exit_code": 1,
+  "log_contains": [
+    "NOTE: Table _checksForPrint created.",
+    "NOTE: Table _listTables created.",
+    "Prints the results of the impacts related to changes in the DWH data model",
+    "NOTE: ODS PDF: rendering images at 150 DPI.",
+    "NOTE: ODS PDF: wrote report to"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": ["Apparent symbolic reference LOGOAMCO not resolved."]
+  }
+}

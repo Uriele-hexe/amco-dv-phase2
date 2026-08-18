@@ -1,0 +1,52 @@
+NOTE: Option OBS changed to 100.
+NOTE: DATA work.hx_check_dwh_datamodel
+
+NOTE: Processing inline DATALINES (2 lines)
+
+NOTE: Read 2 rows from DATALINES.
+NOTE: Wrote work.hx_check_dwh_datamodel (2 rows, 4 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA work.hx_check_in_dataverification
+
+NOTE: Processing inline DATALINES (3 lines)
+
+NOTE: Read 3 rows from DATALINES.
+NOTE: Wrote work.hx_check_in_dataverification (3 rows, 7 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: Option ORIENTATION changed to LANDSCAPE.
+NOTE: Option PAPERSIZE changed to A4.
+NOTE: Option TOPMARGIN changed to 0.1.
+NOTE: Option BOTTOMMARGIN changed to 0.1.
+NOTE: Option LEFTMARGIN changed to 0.1.
+NOTE: Option RIGHTMARGIN changed to 0.1.
+NOTE: Option TITLE changed to  .
++----[Macro: HX_CHECK_DWH_REPORT_AND_MAIL] ------------------------------------------------+
+| Prints the results of the impacts related to changes in the DWH data model |
+| .......................................................................... |
+| Started at : 01JAN2020:12:00:00
++----[Macro: HX_CHECK_DWH_REPORT_AND_MAIL] ------------------------------------------------+
+NOTE: PROC SQL 
+
+NOTE: Table _checksForPrint created.
+NOTE: Table _listTables created.
+NOTE: PROC SQL statement used.
++----[Macro: HX_CHECK_DWH_REPORT_AND_MAIL] ------------------------------------------------+
+| Prints the results of the impacts related to changes in the DWH data model |
+| .......................................................................... |
+| Started at : 01JAN2020:12:00:00
++----[Macro: HX_CHECK_DWH_REPORT_AND_MAIL] ------------------------------------------------+
+WARNING: Apparent symbolic reference LOGOAMCO not resolved.
+NOTE: DATA _null_
+
+NOTE: ODSOUT method OBJODS.head_start() is not implemented; ignored.
+NOTE: ODSOUT method OBJODS.head_end() is not implemented; ignored.
+
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: ODS PDF: rendering images at 150 DPI.
+NOTE: ODS PDF: wrote report to /tmp/work/<run>/dwh_check_datamodel_output.pdf.
